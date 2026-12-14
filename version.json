@@ -1,6 +1,6 @@
 {
-  "latest_version": "0.9.0.0",
-  "minimum_multiplayer_version": "0.9.0.0",
+  "latest_version": "0.10.0.0",
+  "minimum_multiplayer_version": "0.10.0.0",
   "multiplayer_enabled": true,
   "message": "Please update BOLTWORKS to continue playing multiplayer.",
   "download_url": "https://rileythedev.itch.io/boltworks"
